@@ -1,0 +1,445 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+:root {
+  --vinotinto: #741d36;
+  --vinotinto-oscuro: #541326;
+  --dorado: #b99b50;
+  --morado: #922b9b;
+  --gris: #707070;
+  --texto: #28252a;
+  --fondo: #eeeae7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 28px 12px;
+  color: var(--texto);
+  background: var(--fondo);
+  font-family: 'Source Sans 3', Arial, sans-serif;
+  line-height: 1.65;
+}
+
+.documento {
+  width: min(900px, 100%);
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 8px 35px rgba(30, 15, 20, .13);
+}
+
+/* PORTADA */
+
+.portada {
+  min-height: 1120px;
+  padding: 105px 9% 115px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+
+.encabezado {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  align-items: center;
+  gap: 22px;
+}
+
+.escudo {
+  width: 82px;
+  max-height: 125px;
+  object-fit: contain;
+}
+
+.institucion {
+  text-align: center;
+  color: var(--vinotinto);
+  font: 700 15px/1.55 'Montserrat', Arial, sans-serif;
+}
+
+.institucion p {
+  margin: 0;
+}
+
+.linea-vinotinto {
+  height: 2px;
+  background: var(--vinotinto);
+  margin-top: 22px;
+}
+
+.titulo-portada {
+  margin: auto 0;
+  text-align: center;
+  transform: translateY(-5px);
+}
+
+.tipo-informe {
+  margin: 0 0 14px;
+  color: #a87936;
+  font: 800 15px 'Montserrat', sans-serif;
+  letter-spacing: 4px;
+}
+
+.titulo-portada h1 {
+  margin: 0;
+  color: var(--vinotinto-oscuro);
+  font: 800 clamp(38px, 6vw, 58px)/1.2 'Montserrat', sans-serif;
+  letter-spacing: 1px;
+}
+
+.subtitulo {
+  margin: 13px 0 0;
+  color: var(--morado);
+  font: 800 22px 'Montserrat', sans-serif;
+}
+
+.datos-portada {
+  border-top: 2px solid #c7ad6d;
+  padding-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.profesor,
+.bachiller {
+  display: flex;
+  flex-direction: column;
+}
+
+.bachiller {
+  text-align: right;
+}
+
+.etiqueta {
+  color: #858585;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .7px;
+}
+
+.datos-portada strong {
+  color: var(--vinotinto-oscuro);
+  font-size: 16px;
+  margin-top: 4px;
+}
+
+.cedula {
+  color: #777;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* CONTENIDO */
+
+.contenido {
+  padding: 58px 9% 65px;
+  border-top: 7px solid var(--vinotinto);
+}
+
+.encabezado-contenido {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #d7c99e;
+  color: var(--vinotinto);
+  font: 700 10px 'Montserrat', sans-serif;
+  letter-spacing: .8px;
+}
+
+h2 {
+  margin: 34px 0 10px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #e4d9c4;
+  color: var(--vinotinto);
+  font: 800 19px 'Montserrat', sans-serif;
+}
+
+h3 {
+  margin: 0 0 8px;
+  color: var(--vinotinto);
+  font: 700 15px 'Montserrat', sans-serif;
+}
+
+p {
+  margin: 9px 0 13px;
+  text-align: justify;
+}
+
+li {
+  margin: 5px 0;
+}
+
+ul,
+ol {
+  padding-left: 24px;
+}
+
+strong {
+  color: #4b2430;
+}
+
+code {
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: #f4eff2;
+  color: #7a2445;
+  font-family: Consolas, monospace;
+  font-size: .92em;
+}
+
+/* DIAGRAMA MQTT */
+
+.flujo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.nodo {
+  flex: 1;
+  min-width: 0;
+  padding: 16px 10px;
+  border: 1px solid #d9c7cd;
+  border-radius: 9px;
+  background: #fbf8f9;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nodo strong {
+  color: var(--vinotinto);
+  font: 800 12px 'Montserrat', sans-serif;
+}
+
+.nodo span {
+  font-size: 13px;
+}
+
+.nodo small {
+  color: var(--gris);
+  font-size: 11px;
+}
+
+.nodo.broker {
+  background: #f8f2f8;
+  border-color: #cfa9d1;
+}
+
+.flecha {
+  color: var(--dorado);
+  font-size: 25px;
+  font-weight: 700;
+}
+
+/* TABLA */
+
+.tabla-contenedor {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 18px 0;
+  font-size: 14px;
+}
+
+th {
+  padding: 11px;
+  background: var(--vinotinto);
+  color: #fff;
+  text-align: left;
+}
+
+td {
+  padding: 10px;
+  border: 1px solid #e1dadd;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #faf6f7;
+}
+
+/* VENTAJAS Y DESVENTAJAS */
+
+.dos-columnas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.dos-columnas > div {
+  padding: 17px;
+  border: 1px solid #e5d9dd;
+  border-radius: 8px;
+  background: #fdfbfc;
+}
+
+/* EJEMPLO DE CÓDIGO */
+
+pre {
+  overflow-x: auto;
+  padding: 16px;
+  border-left: 4px solid var(--dorado);
+  border-radius: 4px;
+  background: #f6f3f4;
+  line-height: 1.5;
+}
+
+pre code {
+  padding: 0;
+  background: transparent;
+  color: #3f3037;
+}
+
+.referencias {
+  overflow-wrap: anywhere;
+}
+
+/* PIE DE PÁGINA */
+
+.pie-pagina {
+  margin-top: 50px;
+  padding-top: 12px;
+  border-top: 1px solid #d7c99e;
+  color: #777;
+  text-align: center;
+  font: 600 10px 'Montserrat', sans-serif;
+  letter-spacing: .8px;
+}
+
+/* DISEÑO PARA TELÉFONOS */
+
+@media (max-width: 620px) {
+
+  body {
+    padding: 0;
+    background: #fff;
+  }
+
+  .documento {
+    box-shadow: none;
+  }
+
+  .portada {
+    min-height: 100svh;
+    padding: 55px 6% 55px;
+  }
+
+  .encabezado {
+    grid-template-columns: 58px 1fr;
+    gap: 10px;
+  }
+
+  .escudo {
+    width: 55px;
+  }
+
+  .institucion {
+    font-size: 9px;
+    line-height: 1.6;
+  }
+
+  .subtitulo {
+    font-size: 14px;
+  }
+
+  .datos-portada {
+    gap: 12px;
+  }
+
+  .datos-portada strong {
+    font-size: 13px;
+  }
+
+  .etiqueta {
+    font-size: 10px;
+  }
+
+  .contenido {
+    padding: 35px 6%;
+  }
+
+  .encabezado-contenido {
+    font-size: 8px;
+  }
+
+  .flujo {
+    gap: 5px;
+  }
+
+  .nodo {
+    padding: 11px 5px;
+  }
+
+  .nodo strong {
+    font-size: 9px;
+  }
+
+  .nodo span,
+  .nodo small {
+    font-size: 9px;
+  }
+
+  .flecha {
+    font-size: 17px;
+  }
+
+  .dos-columnas {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* IMPRESIÓN */
+
+@media print {
+
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  body {
+    padding: 0;
+    background: #fff;
+  }
+
+  .documento {
+    width: 100%;
+    box-shadow: none;
+  }
+
+  .portada {
+    min-height: 297mm;
+    page-break-after: always;
+  }
+
+  .contenido {
+    border-top: 0;
+  }
+
+  h2 {
+    break-after: avoid;
+  }
+
+  table,
+  .flujo,
+  .dos-columnas {
+    break-inside: avoid;
+  }
+}
